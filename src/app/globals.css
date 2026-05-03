@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-dsg-white-main: #FAFAFA;
+  --color-dsg-black-main: #121213;
+  --color-dsg-binafsha-secondary: #7E00E1;
+  --color-dsg-grey-main: #DAE2EA;
+  --color-dsg-blue: #002AFF;
+  --color-dsg-lime: #A0E510;
+  --color-dsg-purple-soft: #8F7FF4;
+  --color-dsg-purple-light: #B9AFF5;
+  --color-dsg-amber: #FBBF24;
+
+  /* UI colors */
+  --color-color-3: #FEFEFF;
+  --color-color-4: #252727;
+  --color-color-5: #8D8F8F;
+  --color-color-6: #F7FAF8;
+  --color-icon-dashboard: #606E80;
+  --color-layout-border: #E1E5EA;
+
+  /* Fonts */
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Spacing extras */
+  --spacing-4-5: 18px;
+  --spacing-7-5: 30px;
+  --spacing-14-5: 60px;
+
+  /* Background gradients */
+  --bg-dashboard-gradient: linear-gradient(180deg, #FAFAFA 0%, #D6DFEE 100%);
+}
+
+:root {
+  --background: #FAFAFA;
+  --foreground: #121213;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto; /* Lenis handles smooth scroll */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom cursor hide system cursor when our cursor is active */
+body.custom-cursor * {
+  cursor: none !important;
+}
+
+/* Lenis smooth scroll */
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Scroll progress bar */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Glass morphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-dark {
+  background: rgba(18, 18, 19, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}

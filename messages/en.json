@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Log in",
+    "signup": "Get started"
+  },
+  "hero": {
+    "badge": "Design × Development Agency",
+    "headline": "We turn your vision into",
+    "headline-accent": "digital reality",
+    "subtext": "Premium design and development for startups, scale-ups, and enterprises. From concept to code — shipped on time, built to last.",
+    "cta-primary": "Start a project",
+    "cta-secondary": "See our work",
+    "stats-products": "products shipped",
+    "stats-clients": "happy clients",
+    "stats-years": "years of experience"
+  },
+  "services": {
+    "title": "From concept to code",
+    "subtitle": "End-to-end digital product delivery",
+    "industries-label": "Industries we serve",
+    "stack-label": "Our tech stack",
+    "delivery-label": "Delivery times",
+    "industries": ["AI & ML", "AR / VR", "SaaS", "E-Commerce", "Web3", "Real Estate", "Startups", "Mobile Apps", "Enterprise"],
+    "websites": "Websites: 1–4 weeks",
+    "design-systems": "Design systems: 2–4 weeks",
+    "branding": "Branding: 1–3 weeks"
+  },
+  "showcase": {
+    "title": "Our work",
+    "subtitle": "Products we've shipped",
+    "view-case": "View case study"
+  },
+  "booking": {
+    "title": "Ready to build something great?",
+    "subtitle": "Book a free 30-min discovery call. No pressure, no commitment.",
+    "cta": "Book a call"
+  },
+  "testimonials": {
+    "title": "What our clients say",
+    "subtitle": "33+ products shipped. Trusted by teams worldwide."
+  },
+  "faq": {
+    "title": "Your questions, answered",
+    "q1": "Can we make changes after the project starts?",
+    "a1": "Yes. We work in iterative sprints so scope adjustments are built into the process, not treated as exceptions.",
+    "q2": "Can you work alongside our in-house team?",
+    "a2": "Absolutely. We collaborate with internal designers, engineers, and product managers regularly and can fit into your existing workflow.",
+    "q3": "How is Safionix different from hiring a full-time employee?",
+    "a3": "You get a full senior team (design + dev + strategy) for the cost of a single mid-level hire, with no HR overhead or long-term commitment.",
+    "q4": "How does Safionix compare to other agencies or contractors?",
+    "a4": "We own outcomes, not hours. You pay for a shipped product, not time-and-materials. We also have deep experience in AI and emerging-tech products.",
+    "q5": "How is pricing structured?",
+    "a5": "We offer fixed-scope project pricing and monthly retainers. You'll always know the cost upfront before work begins.",
+    "q6": "Do you take on small tasks or one-off requests?",
+    "a6": "Yes — our retainer plans cover ongoing small tasks, bug fixes, and feature additions at a predictable monthly rate.",
+    "q7": "How quickly can you start?",
+    "a7": "Typically within 1–2 weeks after signing. Book a call and we'll give you a realistic timeline based on current capacity.",
+    "cta": "Still have questions? Chat with us"
+  },
+  "footer": {
+    "tagline": "Where passion meets precision.",
+    "legal": "All rights reserved.",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "made-with": "Made with"
+  },
+  "auth": {
+    "login": {
+      "title": "Log in",
+      "email": "Email",
+      "email-placeholder": "hello@safionix.com",
+      "password": "Password",
+      "password-hint": "At least 8 characters",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Continue",
+      "or": "Or log in with",
+      "google": "Continue with Google",
+      "no-account": "Don't have an account?",
+      "signup-link": "Sign up"
+    },
+    "signup": {
+      "step1-title": "Create your account",
+      "step2-title": "Tell us about you",
+      "step3-title": "You're all set!",
+      "name": "Full name",
+      "email": "Work email",
+      "password": "Password",
+      "confirm-password": "Confirm password",
+      "company": "Company / Project name",
+      "role": "Your role",
+      "next": "Continue",
+      "back": "Back",
+      "finish": "Get started",
+      "or": "Or sign up with",
+      "google": "Continue with Google",
+      "have-account": "Already have an account?",
+      "login-link": "Log in"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "services": "Xizmatlar",
+    "portfolio": "Portfolio",
+    "about": "Biz haqimizda",
+    "pricing": "Narxlar",
+    "contact": "Aloqa",
+    "login": "Kirish",
+    "signup": "Boshlash"
+  },
+  "hero": {
+    "badge": "Dizayn va ishlab chiqish agentligi",
+    "headline": "Sizning g'oyangizni",
+    "headline-accent": "raqamli haqiqatga aylantiramiz",
+    "subtext": "Startaplar, o'sib borayotgan kompaniyalar va yirik biznes uchun premium dizayn va ishlab chiqish. Kontseptsiyadan kodgacha — o'z vaqtida va uzoq muddatga.",
+    "cta-primary": "Loyiha boshlash",
+    "cta-secondary": "Ishlarimizni ko'rish",
+    "stats-products": "mahsulot ishga tushirildi",
+    "stats-clients": "mamnun mijoz",
+    "stats-years": "yillik tajriba"
+  },
+  "services": {
+    "title": "Kontseptsiyadan kodgacha",
+    "subtitle": "Raqamli mahsulotni to'liq yaratish",
+    "industries-label": "Sohalar",
+    "stack-label": "Texnologiyalarimiz",
+    "delivery-label": "Muddatlar",
+    "industries": ["AI va ML", "AR / VR", "SaaS", "E-tijorat", "Web3", "Ko'chmas mulk", "Startaplar", "Mobil ilovalar", "Korporativ"],
+    "websites": "Saytlar: 1–4 hafta",
+    "design-systems": "Dizayn tizimlari: 2–4 hafta",
+    "branding": "Brending: 1–3 hafta"
+  },
+  "showcase": {
+    "title": "Bizning ishlarimiz",
+    "subtitle": "Ishga tushirilgan mahsulotlar",
+    "view-case": "Keysni ko'rish"
+  },
+  "booking": {
+    "title": "Ajoyib narsa yaratishga tayyormisiz?",
+    "subtitle": "Bepul 30 daqiqalik kashfiyot qo'ng'irog'ini band qiling. Majburiyat yo'q.",
+    "cta": "Qo'ng'iroq band qilish"
+  },
+  "testimonials": {
+    "title": "Mijozlarimiz nima deydi",
+    "subtitle": "33+ mahsulot ishga tushirildi. Butun dunyo bo'ylab jamoalar ishonadi."
+  },
+  "faq": {
+    "title": "Savollaringiz — javoblarimiz",
+    "q1": "Loyiha boshlangandan keyin o'zgartirishlar kiritish mumkinmi?",
+    "a1": "Ha. Biz iterativ sprintlarda ishlaymiz, shuning uchun o'zgartirishlar jarayonning bir qismi.",
+    "q2": "Siz bizning ichki jamoamiz bilan ishlashingiz mumkinmi?",
+    "a2": "Albatta. Biz ichki dizaynerlar, muhandislar va mahsulot menejerlari bilan muntazam hamkorlik qilamiz.",
+    "q3": "Safionix to'liq vaqtli xodimdan qanday farq qiladi?",
+    "a3": "Siz bitta xodim narxida to'liq senior jamoa (dizayn + ishlab chiqish + strategiya) olasiz, HR xarajatlarsiz.",
+    "q4": "Safionix boshqa agentliklardan qanday farq qiladi?",
+    "a4": "Biz natijaga, soatlarga emas, javobgarmiz. Siz tayyor mahsulot uchun to'laysiz.",
+    "q5": "Narx qanday tuzilgan?",
+    "a5": "Loyihalar uchun belgilangan narx va oylik reteynerlar taklif qilamiz. Narx har doim oldindan ma'lum.",
+    "q6": "Kichik topshiriqlarni qabul qilasizmi?",
+    "a6": "Ha — reteyner rejalarimiz joriy topshiriqlar, xatolarni tuzatish va funksiyalar qo'shishni qamrab oladi.",
+    "q7": "Qachon boshlash mumkin?",
+    "a7": "Odatda shartnoma imzolangandan 1–2 hafta ichida. Qo'ng'iroq band qiling va aniq muddatni bilib oling.",
+    "cta": "Savol bormi? Biz bilan gaplashing"
+  },
+  "footer": {
+    "tagline": "Ishtiyoq aniqlik bilan uchrashgan joy.",
+    "legal": "Barcha huquqlar himoyalangan.",
+    "terms": "Shartlar",
+    "privacy": "Maxfiylik",
+    "made-with": "Sevgi bilan yaratildi"
+  },
+  "auth": {
+    "login": {
+      "title": "Kirish",
+      "email": "Email",
+      "email-placeholder": "hello@safionix.com",
+      "password": "Parol",
+      "password-hint": "Kamida 8 ta belgi",
+      "remember": "Eslab qolish",
+      "forgot": "Parolni unutdingizmi?",
+      "submit": "Davom etish",
+      "or": "Yoki orqali kirish",
+      "google": "Google orqali davom etish",
+      "no-account": "Hisobingiz yo'qmi?",
+      "signup-link": "Ro'yxatdan o'tish"
+    },
+    "signup": {
+      "step1-title": "Hisob yaratish",
+      "step2-title": "O'zingiz haqingizda aytib bering",
+      "step3-title": "Hammasi tayyor!",
+      "name": "To'liq ism",
+      "email": "Ish emaili",
+      "password": "Parol",
+      "confirm-password": "Parolni tasdiqlash",
+      "company": "Kompaniya / Loyiha nomi",
+      "role": "Sizning rolingiz",
+      "next": "Davom etish",
+      "back": "Orqaga",
+      "finish": "Boshlash",
+      "or": "Yoki orqali ro'yxatdan o'tish",
+      "google": "Google orqali davom etish",
+      "have-account": "Allaqachon hisobingiz bormi?",
+      "login-link": "Kirish"
+    }
+  }
+}
