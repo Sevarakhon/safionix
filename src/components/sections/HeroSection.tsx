@@ -2,13 +2,8 @@
 import { useTranslations } from "next-intl"
 import { Link } from "@/lib/navigation"
 import { motion } from "framer-motion"
-import dynamic from "next/dynamic"
 import { ArrowRight, Play } from "lucide-react"
-
-const HeroScene = dynamic(() => import("@/components/three/HeroScene"), {
-  ssr: false,
-  loading: () => null,
-})
+import { Particles } from "@/components/magicui/particles"
 
 const stats = [
   { value: "33+", labelKey: "stats-products" },
@@ -18,37 +13,48 @@ const stats = [
 
 const container = {
   hidden: {},
-  show: {
-    transition: { staggerChildren: 0.1, delayChildren: 0.3 },
-  },
+  show: { transition: { staggerChildren: 0.1, delayChildren: 0.3 } },
 }
 
 const item = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] } },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] },
+  },
 }
 
 export default function HeroSection() {
   const t = useTranslations("hero")
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
-      {/* 3D Background */}
-      <HeroScene />
+    <section className="relative min-h-screen flex items-center overflow-hidden bg-dsg-black-main">
+      {/* Particles background */}
+      <Particles
+        className="absolute inset-0 z-0"
+        quantity={120}
+        ease={80}
+        color="#ffffff"
+        size={0.5}
+        staticity={40}
+      />
 
-      {/* Gradient overlays */}
-      <div className="absolute inset-0 bg-gradient-to-b from-dsg-black-main/60 via-transparent to-dsg-black-main/80 pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(126,0,225,0.12)_0%,_transparent_70%)] pointer-events-none" />
+      {/* Purple radial glow */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_40%,_rgba(126,0,225,0.18)_0%,_transparent_70%)] pointer-events-none z-[1]" />
 
-      {/* Grid pattern */}
+      {/* Subtle grid */}
       <div
-        className="absolute inset-0 pointer-events-none opacity-[0.04]"
+        className="absolute inset-0 pointer-events-none opacity-[0.035] z-[1]"
         style={{
           backgroundImage:
             "linear-gradient(rgba(255,255,255,0.8) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.8) 1px, transparent 1px)",
           backgroundSize: "60px 60px",
         }}
       />
+
+      {/* Bottom fade */}
+      <div className="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-dsg-black-main to-transparent pointer-events-none z-[1]" />
 
       {/* Content */}
       <div className="relative z-10 mx-auto max-w-[1440px] px-6 pt-32 pb-20">
@@ -60,7 +66,7 @@ export default function HeroSection() {
         >
           {/* Badge */}
           <motion.div variants={item}>
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/8 text-white/70 text-xs font-medium mb-8 backdrop-blur-sm">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 text-white/70 text-xs font-medium mb-8 backdrop-blur-sm">
               <span className="w-1.5 h-1.5 rounded-full bg-dsg-lime animate-pulse" />
               {t("badge")}
             </span>
